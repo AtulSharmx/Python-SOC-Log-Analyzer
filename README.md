@@ -56,4 +56,4 @@ Bro someone is hacking: 203.0.113.42 failed 7 times
 
 ## 👤 Author
 
-**AtulSharmx** — BCA Student | Learning Cybersecurity & Python
+**AtulSharmx** — BCA Student | Learning Cybersecurity & Pytho
